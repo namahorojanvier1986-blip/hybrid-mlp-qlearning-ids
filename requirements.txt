@@ -1,7 +1,9 @@
+streamlit
 pandas
 numpy
-scikit-learn
-xgboost
-imbalanced-learn
-streamlit
+scikit-learn==1.5.2
+imbalanced-learn==0.12.4
+matplotlib
+seaborn
 plotly
+joblib
