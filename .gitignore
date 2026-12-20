@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project - ignore big data files
+*.csv
+*.pkl
+*.log
